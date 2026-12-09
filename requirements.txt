@@ -1,0 +1,20 @@
+# Core ML & NLP
+torch>=2.1.0
+transformers>=4.40.0
+datasets>=2.18.0
+accelerate>=0.28.0
+
+# Data & Numerical Evaluation (Part A Metrics)
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+
+# Part B (Generative / RAG QA & LLM-as-a-Judge)
+requests>=2.31.0
+sentence-transformers>=2.6.0
+scikit-learn>=1.4.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.29.0
+tqdm>=4.66.0
