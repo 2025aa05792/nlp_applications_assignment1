@@ -1,0 +1,50 @@
+{
+  "num_evaluated_queries": 100,
+  "num_unanswerable_queries": 20,
+  "f1_relevance_threshold": 0.5,
+  "recall_at_k": {
+    "1": 0.17,
+    "2": 0.23,
+    "3": 0.26,
+    "4": 0.28,
+    "5": 0.33,
+    "6": 0.35,
+    "7": 0.38,
+    "8": 0.41,
+    "9": 0.45,
+    "10": 0.46
+  },
+  "strict_em_recall_at_k": {
+    "1": 0.1,
+    "2": 0.13,
+    "3": 0.14,
+    "4": 0.14,
+    "5": 0.15,
+    "6": 0.17,
+    "7": 0.19,
+    "8": 0.19,
+    "9": 0.19,
+    "10": 0.19
+  },
+  "marginal_recall_gain": {
+    "1": 0.17,
+    "2": 0.06,
+    "3": 0.03,
+    "4": 0.02,
+    "5": 0.05,
+    "6": 0.02,
+    "7": 0.03,
+    "8": 0.03,
+    "9": 0.04,
+    "10": 0.01
+  },
+  "mrr": 0.2418,
+  "strict_em_mrr": 0.1265,
+  "map": 0.2441,
+  "calibration_diagnostics": {
+    "mean_top1_confidence_when_correct": 0.6009,
+    "mean_top1_confidence_when_incorrect": 0.6798,
+    "mean_confidence_gap_when_gold_at_rank_2_or_3": 0.5855,
+    "gold_in_rank_2_or_3_count": 9
+  }
+}
