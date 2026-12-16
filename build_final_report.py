@@ -1,19 +1,54 @@
 """Create the Group 101 submission report from the supplied Word template."""
 
+from copy import deepcopy
 from pathlib import Path
 from shutil import copy2
 
 from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.shared import Inches, Pt
 
 
 ROOT = Path(__file__).resolve().parent
 TEMPLATE = ROOT / "report_work" / "Assignment_1_Report_PS23_101.docx"
+EVIDENCE = ROOT / "report_work" / "evidence"
 OUTPUT = ROOT / "Group_101_Assignment_1_Report_Final.docx"
 
 
 def replace_paragraph(paragraph, text):
     paragraph.clear()
     paragraph.add_run(text)
+
+
+def replace_heading(paragraph, text):
+    run_properties = None
+    if paragraph.runs and paragraph.runs[0]._element.rPr is not None:
+        run_properties = deepcopy(paragraph.runs[0]._element.rPr)
+
+    paragraph.clear()
+    run = paragraph.add_run(text)
+    if run_properties is not None:
+        run._element.insert(0, run_properties)
+
+
+def remove_paragraph(paragraph):
+    paragraph._element.getparent().remove(paragraph._element)
+
+
+def add_figure(doc, image_path, caption):
+    if not image_path.is_file():
+        raise FileNotFoundError(f"Report evidence image not found: {image_path}")
+
+    caption_paragraph = doc.add_paragraph()
+    caption_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    caption_paragraph.paragraph_format.keep_with_next = True
+    caption_run = caption_paragraph.add_run(caption)
+    caption_run.bold = True
+    caption_run.font.size = Pt(9)
+
+    image_paragraph = doc.add_paragraph()
+    image_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    image_paragraph.add_run().add_picture(str(image_path), width=Inches(6.4))
 
 
 def main():
@@ -52,12 +87,19 @@ def main():
     )
 
     paragraphs = doc.paragraphs
+    replace_heading(paragraphs[7], "2. Objective and Dataset")
+    replace_paragraph(
+        paragraphs[9],
+        "This work compares extractive question answering with conversational retrieval-augmented "
+        "generation, evaluating ranking, answerability, evidence grounding, and responsiveness.",
+    )
+    replace_heading(paragraphs[23], "3. Project Workflow")
+    replace_heading(paragraphs[25], "4. Implementation and Evaluation")
     replace_paragraph(
         paragraphs[27],
         "Pipeline B was executed in the BITS PRAYOGSHALA virtual lab using Ollama at "
         "http://localhost:11434, llama3.1:8b for generation and judging, and nomic-embed-text "
-        "for retrieval embeddings. The retained Part C screenshots show the lab session and "
-        "execution; remote-session URL tokens are redacted in the submission copy. "
+        "for retrieval embeddings. Representative execution evidence appears in section 4.4. "
         "Hardware/GPU specifications were not recorded in the supplied logs.",
     )
     replace_paragraph(
@@ -154,35 +196,23 @@ def main():
     )
     replace_paragraph(
         paragraphs[36],
-        "Representative environment, prompt, answerable, unanswerable, execution, and evaluation "
-        "screenshots are supplied in outputs/PartC_Screenshots.docx. That file is included with the "
-        "submission package alongside the Pipeline A and Pipeline B output logs and JSON files.",
+        "Figures 1-5 show the lab execution, representative answerable and unanswerable cases, "
+        "the final M4 evaluation summary, and saved evaluation outputs.",
     )
-    replace_paragraph(
-        paragraphs[38],
-        "[x] Part A Deliverable: notebook/script, Top-K candidates and confidence scores, no-answer "
-        "flags, from-scratch Recall@K/MRR/MAP, Recall@K plot, and critical analysis are included.",
-    )
-    replace_paragraph(
-        paragraphs[39],
-        "[x] Part B Deliverable: end-to-end RAG notebook/script, local Ollama integration, execution "
-        "log, Unanswerable handling, and LLM-as-a-Judge Faithfulness and Answer Relevance outputs are included.",
-    )
-    replace_paragraph(
-        paragraphs[40],
-        "[x] Part C Screenshots: the separate PartC_Screenshots.docx file contains test-case and "
-        "BITS PRAYOGSHALA environment and execution evidence. Its earlier judge-summary screenshot "
-        "is superseded by the final M4 JSON metrics reported above.",
-    )
-    replace_paragraph(
-        paragraphs[41],
-        "[x] Contribution & Report: All four member names, BITS IDs, and contributions are listed in the report.",
-    )
-    replace_paragraph(
-        paragraphs[42],
-        "[x] Archive & Single Submission: all deliverables are packaged in 101.zip; one group member "
-        "must still upload the archive through the portal.",
-    )
+    replace_heading(paragraphs[35], "4.4 Representative Execution Evidence")
+
+    for index in (3, 5, *range(12, 23), *range(37, 43)):
+        remove_paragraph(paragraphs[index])
+
+    figures = [
+        ("lab_execution.png", "Figure 1. Pipeline B execution in the BITS PRAYOGSHALA lab."),
+        ("answerable_example.png", "Figure 2. Answerable Pipeline B example with retrieved evidence."),
+        ("unanswerable_example.png", "Figure 3. Unanswerable Pipeline B example."),
+        ("final_m4_summary.png", "Figure 4. Final M4 evaluation summary: 99 evaluated, 1 skipped."),
+        ("output_files.png", "Figure 5. Evaluation output files saved for the assignment."),
+    ]
+    for image_name, caption in figures:
+        add_figure(doc, EVIDENCE / image_name, caption)
 
     doc.save(OUTPUT)
     print(OUTPUT)

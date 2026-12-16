@@ -64,17 +64,9 @@ The final 100-record rerun is `outputs/pipeline_b_100_rerun.json`: 99 RAG execut
 
 Treat the near-perfect Faithfulness mean cautiously: qualitative review found an answerable question (“What was the first film he did in the US?”) answered as `Unanswerable` even though the retrieved evidence identifies *Flesh and Blood (1985)*. The judge still awarded Faithfulness 5/5. See section 4.3 of `Group_101_Assignment_1_Report_Final.docx` for the qualitative audit and unanswerable analysis.
 
-An earlier legacy notebook export recorded one Ollama HTTP 500 while judging a different record; that record succeeded in the final M4 evaluation. The 500 response does not include a deeper server-side cause. The older screenshot in `outputs/PartC_Screenshots.docx` is labeled as superseded.
+An earlier legacy notebook export recorded one Ollama HTTP 500 while judging a different record; that record succeeded in the final M4 evaluation. The 500 response does not include a deeper server-side cause. The final report embeds the full lab screenshot, representative QA examples, and the final M4 summary. The standalone `outputs/PartC_Screenshots.docx` is retained as workspace source only and excluded from `101.zip`.
 
-Build the Word report with `python build_final_report.py`. It uses the assignment template at `report_work/Assignment_1_Report_PS23_101.docx`.
-
-## Final submission checklist
-
-- Run Pipeline B on the agreed evaluation set with Ollama/LM Studio available; do not treat an error-only output as a result.
-- Copy the actual aggregate judge scores and representative failure cases from the two judge JSON files into the Group 101 report.
-- Add screenshots of answerable and Unanswerable Pipeline B examples, plus BITS CSIS/PRAYOGSHALA usage (or the required blocker evidence).
-- Fill the missing member names/IDs/contributions in the report and verify the report's Part B text matches the model and sample size actually used.
-- Include this repository, report, screenshots, logs, and output JSONs in `101.zip`. Do not include local virtual environments, caches, secrets, or model files.
+Build the Word report with `python build_final_report.py`. It uses the template at `report_work/Assignment_1_Report_PS23_101.docx` and the sanitized evidence images in `report_work/evidence/`.
 
 ## Tests
 
