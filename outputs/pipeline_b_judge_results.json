@@ -1,0 +1,71 @@
+{
+  "summary": {
+    "evaluated_examples": 3,
+    "skipped_examples": 0,
+    "faithfulness_mean_1_to_5": 5,
+    "faithfulness_mean_0_to_1": 1.0,
+    "answer_relevance_mean_1_to_5": 3.6667,
+    "answer_relevance_mean_0_to_1": 0.6667
+  },
+  "per_example": [
+    {
+      "example_id": "C_28fc8af7d9f94c5e868770b55c3a16a0_0_t0",
+      "question": "What was the first film he did in the US?",
+      "generated_answer": "Flesh and Blood (1985)",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Concise and directly responsive, providing the requested film title and year.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Concise and directly responsive, providing the requested film title and year.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_5c07535a5a154b7f866ba89668c1998c_0_t7",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Schuur's performance at the Monterey Jazz Festival in 1979 created a \"minor sensation\" and impressed Stan Getz, who became her advisor and coach, teaching her that \"less is more\".",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the evidence, specifically Evidence 1 and Evidence 2, which mention Schuur's performance at Monterey in 1979 creating a 'minor sensation' and Stan Getz's impression and subsequent mentorship.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the evidence, specifically Evidence 1 and Evidence 2, which mention Schuur's performance at Monterey in 1979 creating a 'minor sensation' and Stan Getz's impression and subsequent mentorship.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 2,
+        "reason": "The answer mentions an interesting aspect, but it's not directly responding to the question about other aspects.",
+        "raw_response": "{\"score\": 2, \"reason\": \"The answer mentions an interesting aspect, but it's not directly responding to the question about other aspects.\"}",
+        "normalized_score": 0.25
+      }
+    },
+    {
+      "example_id": "C_46e38bc1bad2477794a447748d47fd51_0_t5",
+      "question": "What was the return of Tricky?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the return of Tricky, but the evidence does not provide a direct answer to this question. The evidence mentions that Tricky had not been featured on a Massive Attack album since 1994's Protection, and that Del Naja confirmed in a 2013 interview that a reunion with Tricky was true, but it does not explicitly state what the return of Tricky refers to. Therefore, the answer 'Unanswerable' is correct.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the return of Tricky, but the evidence does not provide a direct answer to this question. The evidence mentions that Tricky had not been featured on a Massive Attack album since 1994's Protection, and that Del Naja confirmed in a 2013 interview that a reunion with Tricky was true, but it does not explicitly state what the return of Tricky refers to. Therefore, the answer 'Unanswerable' is correct.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing a fact",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing a fact\"}",
+        "normalized_score": 0.75
+      }
+    }
+  ],
+  "skipped": [],
+  "metadata": {
+    "created_utc": "2026-12-15T14:18:27.720236+00:00",
+    "judge_model": "llama3.1:8b",
+    "ollama_url": "http://localhost:11434",
+    "input": "outputs/pipeline_b_predictions.json",
+    "rubric": "Faithfulness is judged against retrieved evidence; relevance is judged from question and answer only."
+  }
+}

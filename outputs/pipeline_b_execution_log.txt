@@ -1,0 +1,89 @@
+Pipeline B - Generative RAG execution
+Started UTC: 2026-12-15T14:23:38.128566+00:00
+Input file: outputs/quac_eval_subset.json
+Examples selected: 100
+Top-K retrieved chunks: 3
+------------------------------------------------------------
+[1/100] C_28fc8af7d9f94c5e868770b55c3a16a0_0_t0: Flesh and Blood (1985)
+[2/100] C_5c07535a5a154b7f866ba89668c1998c_0_t7: Schuur's performance at the Monterey Jazz Festival in 1979 created a "minor sensation" and impressed Stan Getz, who became her advisor and coach, teaching her that "less is more".
+[3/100] C_46e38bc1bad2477794a447748d47fd51_0_t5: Unanswerable
+[4/100] C_5d9c4a2784944ab28ce1b634019d3d86_0_t1: September 27, 2005.
+[5/100] C_8812f60078f14c69a724af179e567d72_0_t5: Unanswerable
+[6/100] C_be8088e1306642f897d4c837cceefc90_1_t4: At the age of 7, he composed his first work, Sadness, a 23-measure solo piano piece in C minor.
+[7/100] C_620311268a6e4b9b8b319ded5e244ccd_1_t0: Yes.
+[8/100] C_40c7c5d44ee4405fb6facdb95f47b192_0_t1: They introduced "It Was A Very Good Year" in 1961, later a standard for Frank Sinatra, and they were one of the first to spot the potential of English language versions of Jacques 
+[9/100] C_f0719ae80d6b47d59eab220396855912_1_t8: Since retiring, Khan has written opinion pieces on cricket for various British and Asian newspapers, especially regarding the Pakistani national team. His contributions have been p
+[10/100] C_f0555dd820d84564a189474bbfffd4a1_0_t3: Azaria's friends refer to him as "the freakish mimic" due to his ability to copy almost anyone's voice, instantly after he has heard it. He can "remember every voice I hear, famous
+[11/100] C_d2ac7e99172045a595be3b87b03f6ace_0_t3: The group produced the first accurate maps of the region around the mountain, and Mallory's party were the first Westerners to view the Western Cwm at the foot of the Lhotse face. 
+[12/100] C_dce5200ed3904c25a8fce8819c24ce49_0_t2: The Bad Seeds appeared in the Wim Wenders film Wings of Desire in 1987, and Cave was also featured in the 1988 film Ghosts... of the Civil Dead, which he and Race co-wrote. Cave's 
+[13/100] C_4693147d57954aa584b21dfb82630d1b_0_t2: Unanswerable
+[14/100] C_ef4de47c29704bc9bdbd6e76916ab9fc_1_t0: May 20, 1927
+[15/100] C_ab92a75f5f3a4a148de4dbd875bae151_0_t3: Parsons' upbringing with a liberal but strongly-religious father made the question of the role of culture and religion in the basic processes of world history a persistent puzzle i
+[16/100] C_c1b7c33f8e39476ca7e20bb7de6af004_0_t7: Peters sings four songs on the CD accompanying a 2005 children's picture book Dewey Doo-it Helps Owlie Fly Again, the proceeds of which benefit the Christopher Reeve Foundation. He
+[17/100] C_a3ad766d3b594e9c9fe313a83dc9b14b_0_t5: In Game 1 of the 1963 World Series, Koufax beat Whitey Ford 5-2, striking out 15 batters, including the first 5, breaking Carl Erskine's decade-old record of 14 strikeouts.
+[18/100] C_1d2460f1bf3c4b5bb59ff19de0428c45_1_t4: The Simple Life, Kids in America, Eve, Six Feet Under, American Dreams, 8 Simple Rules for Dating My Teenage Daughter, Chuck, Project Runway, and Great News.
+[19/100] C_c0b42a92fc824ee99a9bbe8d08035b03_0_t6: The argument that The Daily Telegraph acted responsibly as the allegations it reported were of sufficient public interest to outweigh the damage caused to Galloway's reputation did
+[20/100] C_a7eb35a81b1e4dc1851bb9dcfc88f608_0_t5: Thrice released The Alchemy Index Vols. III & IV - Earth & Air on April 15, 2008, and toured with Circa Survive and Pelican in spring 2008 to support the album.
+[21/100] C_6effb062ee114108ba154875a2778b32_0_t2: Weird Al Yankovic also starred in a film called "Spy Hard", which was a comedy film released in 1996.
+[22/100] C_7d7fdb47c92c4557b7866c249f44c081_1_t5: He turned face on the February 24, 1990 episode of Superstars.
+[23/100] C_e8265d6ac3e24cecad30022bfbefe6fe_0_t6: Searle had a notable debate with Derrida.
+[24/100] C_ac5f94d5556c46bca7e8b6b79564a8e7_0_t4: Christie was considered for the roles of Secretary of Homeland Security and Secretary of Veterans Affairs, but turned them down. He was also on the shortlist for vice-presidential 
+[25/100] C_239885d56720427eb024f34ae398f554_0_t0: Her confrontational tactics in dealing with the authorities.
+[26/100] C_239885d56720427eb024f34ae398f554_0_t3: breaking into vacant homes
+[27/100] C_a722bf043d454060b25ef2d81081e05c_1_t6: Most of these funds were allegedly stolen by people from Yeltsin's circle and placed in foreign banks.
+[28/100] C_7f124622e90a43a190f2614e3d7a3f27_0_t0: July 2, 1962.
+[29/100] C_4acba23359764136b51b9a49cc4deff1_0_t2: Yes, 15 others came forward alleging similar abuse.
+[30/100] C_4f603d42ef84481aaec76d50b65c5c13_1_t2: He implemented stylistic changes with an updated set, new graphics, and his monologue sometimes taking place while standing in front of a screen. He also increased the usage of mor
+[31/100] C_0cd8374d8a614e3083674c49ae1b3a0c_1_t7: Unanswerable
+[32/100] C_f16b10dbf2d54c7c9553045b0eff4f97_1_t3: Unanswerable
+[33/100] C_01e52333288f47fcb1e611c5385ffe29_1_t1: The plague included a significant number of deaths, with 300 people buried in St Olave's churchyard.
+[34/100] C_572c48f92e69426d888da30378eb1ee9_0_t5: Jamie resurrected her, reaching back through time to stop her spirit passing into the afterlife.
+[35/100] C_20ee6a2279e7499b9341cf357875ff11_0_t2: Erskine May and Bradlaugh himself were questioned by the Committee, with Bradlaugh arguing that, should the Committee decide he had no right to affirm, he would take the oath and r
+[36/100] C_bdfc80a3af3c445e96fb1f65d6692833_0_t0: Switchblade Smiles", "Velociraptor", "La Fee Verte", "Days Are Forgotten", and "Goodbye Kiss" were some songs on the Velociraptor album.
+[37/100] C_4815dacd72a145519e1abb7e2c90ca7d_0_t10: Unanswerable
+[38/100] C_771624db47964ddeb9fe8bc6d2ff1c01_1_t3: Unanswerable
+[39/100] C_973af27aaf7049b88c7ac831417b495d_0_t2: Unanswerable
+[40/100] C_f90b474821d7408e8f650ce2c0af0ca4_1_t2: ERROR - Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+[41/100] C_912832bc46a5451381275ef4f5c70a33_1_t5: Unanswerable
+[42/100] C_dc45ec46ac74469694ea2793613463bd_1_t2: Unanswerable
+[43/100] C_207b6af621e445289ae79262dfc3f3cb_0_t1: Unanswerable
+[44/100] C_74c8ce06e1ac4cf19fdcbef6e9824782_0_t5: Shermer has not mentioned his education in the provided evidence.
+[45/100] C_aee0a21bfbbd4a35b24924b0b130b141_1_t3: They enjoyed some mainstream success when they entered the singles charts with "Si Tu Dois Partir", a French-language version of Bob Dylan's "If You Gotta Go, Go Now".
+[46/100] C_7d9eebd9b0e548f08eb64cbdf717df35_1_t0: Bertie Wooster and his friend Bingo Little were born in the same village only a few days apart.
+[47/100] C_9ca6be24ee474446930ce094073f31c2_0_t6: Unanswerable
+[48/100] C_9f242519ee2742d091c874d56dd33f10_1_t2: Pudhiya Geethai, Parwana, Suno Sasurjee, Naani, Vaada, Zameer: The Fire Within, Narasimhudu, Mere Jeevan Saathi, Humko Tumse Pyaar Hai, and Ankahee.
+[49/100] C_8ed7e711f13b4474891dca6e5c1764d0_1_t3: He played the starring role of Tevye in Fiddler on the Roof, which toured for eight weeks, and the part was like a "homecoming" for him. He also starred as Arthur Goldman in The Ma
+[50/100] C_46e38bc1bad2477794a447748d47fd51_1_t5: The trio became known for often not being able to easily get along with one another and working increasingly separately.
+[51/100] C_bdfc80a3af3c445e96fb1f65d6692833_1_t2: They found success, as the album reached No. 1 in the UK Albums Chart, spent two weeks there, was shortlisted for the 2009 Mercury Prize, and was named 'Best Album' at the 2009 Q A
+[52/100] C_721c2ff2b119415c901a3cd1ec2beb28_1_t5: Ross was one of the supporters of Sir William Osler in the founding of the History of Medicine Society in 1912, and in 1913 was involved in other activities. He also initiated orga
+[53/100] C_1873c4f81ac24c6980a3235172ccebab_0_t1: Arima Kihei was arrogant and overly eager to battle, and not a terribly talented swordsman.
+[54/100] C_ea6b0ffc80bb47eeafda37d4f9386900_0_t7: ERROR - Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+[55/100] C_5584021b4d8541308fb1a14fab2f6642_0_t2: Criticism of big government, liberalism, and liberal activism, as well as accusations of liberal bias in the mainstream news media. Concerns about national identity, including the 
+[56/100] C_050a40ff55ed4bb79eb83fac1e62f98a_1_t3: Sondheim spent several summers at Camp Androscoggin, and his interest in theatre was sparked by a Broadway musical he saw at the age of nine. He was born into a Jewish family in Ne
+[57/100] C_85149b67e8d24a26b7d658d27552f3b0_1_t4: Unanswerable
+[58/100] C_b57725f0b0b0415181f2adf09103889b_1_t6: She said that the United States had increasingly ignored the significance of the United Nations and became increasingly isolated, which was problematic because "relative isolation 
+[59/100] C_ad0d42cc2462422fbf95d2b24530516c_0_t1: Unanswerable
+[60/100] C_fa01ebe713ce45dea1161a324de649cb_0_t4: Bocelli recorded a Portuguese version of "Vivo per lei" with Brazilian singer Sandy for his 1997 compilation album, Romanza.
+[61/100] C_e38d18bd71164013897e7c94546c66c1_1_t4: Dian Belmont is the girlfriend of the Sandman, and the aunt of Sandy the Golden Boy.
+[62/100] C_ba993401ee25466c97eac9561df6540f_1_t7: She made a special appearance in the song "Deewangi Deewangi" from the 2007 melodrama Om Shanti Om, and also ventured into voice acting, voicing for her younger sister Kareena in t
+[63/100] C_ed9a41f1116a4227b8af50e803362503_1_t6: Unanswerable
+[64/100] C_86015433fc7948de858e4b8cff48d776_0_t1: Pratt stated in his defence that he only wanted to injure, not kill, Verwoerd.
+[65/100] C_f0555dd820d84564a189474bbfffd4a1_1_t0: He played Jim Brockmire, a legendary baseball announcer, in the Funny or Die web-series Gamechangers, and has since appeared as Brockmire on the NFL Network's The Rich Eisen Podcas
+[66/100] C_4c961fa681534468b0b85647f4a4974a_1_t6: Green for All launched the Green-Collar Cities Program to help cities build local green economies and started the Green for All Capital Access Program to assist green entrepreneurs
+[67/100] C_0bad104c7bae47e58107815068d9a595_0_t3: January 25, 1933.
+[68/100] C_4e9f75b18db0499db6826767e9390886_1_t7: Unanswerable
+[69/100] C_b8fa5e017a84478da094849cdfa0a5cd_0_t2: The film's graphic and disturbing content, as well as its perceived exploitation of its subjects, were specific things that people didn't like about it.
+[70/100] C_e78f7c1005d249ae9532f26a9fc1e935_1_t1: Raoul in The Phantom of the Opera at Her Majesty's Theatre in 1992.
+[71/100] C_32f044eea42f42bd8b8242af7836aaaf_1_t0: ERROR - Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+[72/100] C_ba97b5082590467f9fcb6e7e94112bb4_1_t0: 1970
+[73/100] C_87d3aee598f04798b16d7b66bb341626_1_t0: Unanswerable
+[74/100] C_538a03f808594d709acca8b640c398c6_1_t1: His voice was described as average or limited, and his appeal was thought to be based on image rather than his voice itself.
+[75/100] C_f0caee6e7a294745a11a58d9005ccd4f_1_t0: Angela Davis was born in Birmingham, Alabama, and grew up in a family surrounded by communist organizers and thinkers. She was involved in her church youth group and the Girl Scout
+[76/100] C_1a7913cc22c34b79835901e7d70fbebe_0_t10: Supporters of Pinochet kicked and insulted Francisco Cuadrado Prats, who spat on the coffin, and celebrated his death in Alameda Avenue. Meanwhile, outside the Military Hospital, s
+[77/100] C_538a03f808594d709acca8b640c398c6_0_t5: Unanswerable
+[78/100] C_fa01ebe713ce45dea1161a324de649cb_0_t6: Yes.
+[79/100] C_7f124622e90a43a190f2614e3d7a3f27_0_t3: He was a valedictorian of West Point and graduated first in his class.
+[80/100] C_b2024f6d97cd4bd1a09495a08923bc01_0_t7: Forte's family is very close to him, and his mother has been involved in his film career. He has also been open about his obsessive-compulsive disorder (OCD) and has discussed it i
+[81/100] C_fc4c82b0af35482fab9eb9444c0d9be1_1_t2: The Faber Grand Prix in Hanover.
+[82/100] C_1c9d0ed95624418ba62ee67fd51ac950_0_t8: ERROR - Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+[83/100] C_835d8effe41a4f00a8af780411e70544_1_t1: ERROR - Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)

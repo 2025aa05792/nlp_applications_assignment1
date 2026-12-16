@@ -1,0 +1,1708 @@
+{
+  "summary": {
+    "evaluated_examples": 99,
+    "skipped_examples": 1,
+    "faithfulness_mean_1_to_5": 4.9899,
+    "faithfulness_mean_0_to_1": 0.9975,
+    "answer_relevance_mean_1_to_5": 3.5758,
+    "answer_relevance_mean_0_to_1": 0.6439
+  },
+  "per_example": [
+    {
+      "example_id": "C_28fc8af7d9f94c5e868770b55c3a16a0_0_t0",
+      "question": "What was the first film he did in the US?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the first film he did in the US, but the evidence does not provide a direct answer to this specific question. It mentions that Verhoeven moved to Hollywood for a wider range of opportunities in filmmaking, but it does not specify which film was his first in the US.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the first film he did in the US, but the evidence does not provide a direct answer to this specific question. It mentions that Verhoeven moved to Hollywood for a wider range of opportunities in filmmaking, but it does not specify which film was his first in the US.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of information",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_5c07535a5a154b7f866ba89668c1998c_0_t7",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Diane Schuur's performance at the Monterey Jazz Festival in 1979 created a \"minor sensation\" and impressed jazz saxophonist Stan Getz, who became her advisor and coach, teaching her that \"less is more\".",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the evidence, specifically Evidence 1 and Evidence 2, which mention Schuur's performance at Monterey in 1979 and Getz's role as her advisor and coach.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the evidence, specifically Evidence 1 and Evidence 2, which mention Schuur's performance at Monterey in 1979 and Getz's role as her advisor and coach.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about a specific event and its impact, but it does not address the question about other interesting aspects of the article.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about a specific event and its impact, but it does not address the question about other interesting aspects of the article.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_46e38bc1bad2477794a447748d47fd51_0_t5",
+      "question": "What was the return of Tricky?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the return of Tricky, but the evidence does not provide a direct answer to this question. The evidence mentions that Tricky had not been featured on a Massive Attack album since 1994's Protection, and that Del Naja confirmed in a 2013 interview that a reunion with Tricky was true, but it does not explicitly state what the return of Tricky refers to. Therefore, the answer 'Unanswerable' is correct.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the return of Tricky, but the evidence does not provide a direct answer to this question. The evidence mentions that Tricky had not been featured on a Massive Attack album since 1994's Protection, and that Del Naja confirmed in a 2013 interview that a reunion with Tricky was true, but it does not explicitly state what the return of Tricky refers to. Therefore, the answer 'Unanswerable' is correct.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing a fact",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing a fact\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_5d9c4a2784944ab28ce1b634019d3d86_0_t1",
+      "question": "When was The Naked Truth released ?",
+      "generated_answer": "September 27, 2005.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly stated in Evidence 1",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly stated in Evidence 1\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_8812f60078f14c69a724af179e567d72_0_t5",
+      "question": "did he ever live any place else",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is phrased as 'did he ever live any place else', which is a negative question. The evidence does not provide information about places Argento did not live, only about places he did live. Therefore, it is unanswerable based on the provided evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is phrased as 'did he ever live any place else', which is a negative question. The evidence does not provide information about places Argento did not live, only about places he did live. Therefore, it is unanswerable based on the provided evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_be8088e1306642f897d4c837cceefc90_1_t4",
+      "question": "Did he compose anything noteworthy during those years?",
+      "generated_answer": "At the age of 7, he composed his first work, Sadness, a 23-measure solo piano piece in C minor.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which states that at the age of 7, Barber composed his first work, Sadness, a 23-measure solo piano piece in C minor.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which states that at the age of 7, Barber composed his first work, Sadness, a 23-measure solo piano piece in C minor.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies a specific fact about his composition",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies a specific fact about his composition\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_620311268a6e4b9b8b319ded5e244ccd_1_t0",
+      "question": "Did he convert to the roman catholic church?",
+      "generated_answer": "Yes.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1, which states that Pugin converted to the Roman Catholic Church in 1834.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1, which states that Pugin converted to the Roman Catholic Church in 1834.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "direct yes/no response",
+        "raw_response": "{\"score\": 5, \"reason\": \"direct yes/no response\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_40c7c5d44ee4405fb6facdb95f47b192_0_t1",
+      "question": "What are some other important things to happen during this time?",
+      "generated_answer": "They introduced \"It Was A Very Good Year\" in 1961, later a standard for Frank Sinatra, and they were one of the first to spot the potential of English language versions of Jacques Brel's songs by recording \"Seasons in the Sun\" in 1963. They encouraged young songwriters.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which states that the Kingston Trio introduced 'It Was A Very Good Year' in 1961 and recorded 'Seasons in the Sun' in 1963, and that they encouraged young songwriters.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which states that the Kingston Trio introduced 'It Was A Very Good Year' in 1961 and recorded 'Seasons in the Sun' in 1963, and that they encouraged young songwriters.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 2,
+        "reason": "The answer is partially relevant, but it only addresses one specific event and does not provide a comprehensive list of other important things that happened during this time.",
+        "raw_response": "{\"score\": 2, \"reason\": \"The answer is partially relevant, but it only addresses one specific event and does not provide a comprehensive list of other important things that happened during this time.\"}",
+        "normalized_score": 0.25
+      }
+    },
+    {
+      "example_id": "C_f0719ae80d6b47d59eab220396855912_1_t8",
+      "question": "Did he do any more work regarding cricket?",
+      "generated_answer": "Since retiring, Khan has written opinion pieces on cricket for various British and Asian newspapers, especially regarding the Pakistani national team. His contributions have been published in India's Outlook.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that Khan has written opinion pieces on cricket for various British and Asian newspapers since retiring.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that Khan has written opinion pieces on cricket for various British and Asian newspapers since retiring.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly answers the question with specific information about Khan's post-retirement work related to cricket.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly answers the question with specific information about Khan's post-retirement work related to cricket.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_f0555dd820d84564a189474bbfffd4a1_0_t3",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Azaria's friends refer to him as \"the freakish mimic\" due to his ability to copy almost anyone's voice, instantly after he has heard it. He can \"remember every voice I hear, famous or otherwise ... they kind of remain in the memory banks, so I'm ready to trot them out.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which states that Azaria's friends refer to him as 'the freakish mimic' due to his ability to copy almost anyone's voice, instantly after he has heard it.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which states that Azaria's friends refer to him as 'the freakish mimic' due to his ability to copy almost anyone's voice, instantly after he has heard it.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific fact about the article's content",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific fact about the article's content\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_d2ac7e99172045a595be3b87b03f6ace_0_t3",
+      "question": "What else can you tell me about this climb",
+      "generated_answer": "The group produced the first accurate maps of the region around the mountain, and Mallory's party were the first Westerners to view the Western Cwm at the foot of the Lhotse face. They also charted the course of the Rongbuk Glacier up to the base of the North Face and discovered the East Rongbuk Glacier, which is now used by nearly all climbers on the Tibetan side of the mountain.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Provides specific, relevant information about the climb",
+        "raw_response": "{\"score\": 5, \"reason\": \"Provides specific, relevant information about the climb\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_dce5200ed3904c25a8fce8819c24ce49_0_t2",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "The Bad Seeds appeared in the Wim Wenders film Wings of Desire in 1987, and Cave was also featured in the 1988 film Ghosts... of the Civil Dead, which he and Race co-wrote. Cave's first novel And the Ass Saw the Angel was published in 1989.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is a direct summary of the provided evidence, accurately referencing the film appearances and novel publication.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is a direct summary of the provided evidence, accurately referencing the film appearances and novel publication.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about Nick Cave's film and literary work, not the article in question.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about Nick Cave's film and literary work, not the article in question.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_4693147d57954aa584b21dfb82630d1b_0_t2",
+      "question": "Is it still being used?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is asking about the current usage of the concept or title 'rock' or 'petra' in the context of the passage, but the evidence provided does not address the current usage or its relevance to the present day. The evidence focuses on the interpretation of the passage in the context of the Eastern Orthodox Church and the role of Peter, but does not provide information on whether the concept is still being used or referenced in any way.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is asking about the current usage of the concept or title 'rock' or 'petra' in the context of the passage, but the evidence provided does not address the current usage or its relevance to the present day. The evidence focuses on the interpretation of the passage in the context of the Eastern Orthodox Church and the role of Peter, but does not provide information on whether the concept is still being used or referenced in any way.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_ef4de47c29704bc9bdbd6e76916ab9fc_1_t0",
+      "question": "When did Lindbergh start flying?",
+      "generated_answer": "May 20, 1927",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that Lindbergh took off from Roosevelt Field on Friday, May 20, 1927.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that Lindbergh took off from Roosevelt Field on Friday, May 20, 1927.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_ab92a75f5f3a4a148de4dbd875bae151_0_t3",
+      "question": "Why did he concentrate so much on religious literature?",
+      "generated_answer": "Parsons' upbringing with a liberal but strongly-religious father made the question of the role of culture and religion in the basic processes of world history a persistent puzzle in his mind.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which states that Parsons' upbringing with a liberal but strongly-religious father made the question of the role of culture and religion in the basic processes of world history a persistent puzzle in his mind.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which states that Parsons' upbringing with a liberal but strongly-religious father made the question of the role of culture and religion in the basic processes of world history a persistent puzzle in his mind.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is a narrative that provides background information, but does not directly address the question about why he concentrated on religious literature.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is a narrative that provides background information, but does not directly address the question about why he concentrated on religious literature.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_c1b7c33f8e39476ca7e20bb7de6af004_0_t7",
+      "question": "Any interesting facts on her books?",
+      "generated_answer": "Peters sings four songs on the CD accompanying a 2005 children's picture book Dewey Doo-it Helps Owlie Fly Again, the proceeds of which benefit the Christopher Reeve Foundation. Her co-star from Sunday in the Park with George, Mandy Patinkin, also sings on the CD.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which provides specific details about the CD accompanying the book Dewey Doo-it Helps Owlie Fly Again.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which provides specific details about the CD accompanying the book Dewey Doo-it Helps Owlie Fly Again.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about the CD and the Christopher Reeve Foundation, not about her books.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about the CD and the Christopher Reeve Foundation, not about her books.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_a3ad766d3b594e9c9fe313a83dc9b14b_0_t5",
+      "question": "In what other games did Koufax perform well?",
+      "generated_answer": "In Game 1 of the 1963 World Series, Koufax beat Whitey Ford 5-2, striking out 15 batters, including the first 5, breaking Carl Erskine's decade-old record of 14 strikeouts.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not address the question about Koufax's performance in other games.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not address the question about Koufax's performance in other games.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_1d2460f1bf3c4b5bb59ff19de0428c45_1_t4",
+      "question": "did she have any other shows",
+      "generated_answer": "The Simple Life, Kids in America, Eve, Six Feet Under, American Dreams, 8 Simple Rules for Dating My Teenage Daughter, Chuck, Project Runway, and Great News.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All shows mentioned are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All shows mentioned are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer lists multiple shows, but it does not directly address whether the subject had any other shows beyond the ones mentioned in the question.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer lists multiple shows, but it does not directly address whether the subject had any other shows beyond the ones mentioned in the question.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_c0b42a92fc824ee99a9bbe8d08035b03_0_t6",
+      "question": "Did this argument work in their favor?",
+      "generated_answer": "The argument that The Daily Telegraph acted responsibly as the allegations it reported were of sufficient public interest to outweigh the damage caused to Galloway's reputation did not work in their favor.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, specifically Evidence 2, where it is stated that the trial judge did not accept this defence, noting that the newspaper was not neutral but both embraced the allegations with relish and fervour and went on to embellish them.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, specifically Evidence 2, where it is stated that the trial judge did not accept this defence, noting that the newspaper was not neutral but both embraced the allegations with relish and fervour and went on to embellish them.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is a restatement of the question, but does not directly address the question of whether the argument worked in their favor.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is a restatement of the question, but does not directly address the question of whether the argument worked in their favor.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_a7eb35a81b1e4dc1851bb9dcfc88f608_0_t5",
+      "question": "What were they doing in 2008?",
+      "generated_answer": "Thrice released The Alchemy Index Vols. III & IV - Earth & Air on April 15, 2008, and toured with Circa Survive and Pelican in spring 2008 to support the album.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the evidence, specifically Evidence 2 and Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the evidence, specifically Evidence 2 and Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specifically mentions activities in 2008",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specifically mentions activities in 2008\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_6effb062ee114108ba154875a2778b32_0_t2",
+      "question": "any other films?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for any other films, but the evidence only mentions one film, UHF, and does not provide information about other films.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for any other films, but the evidence only mentions one film, UHF, and does not provide information about other films.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing additional film information",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing additional film information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_7d7fdb47c92c4557b7866c249f44c081_1_t5",
+      "question": "What is interesting about Big boss man?",
+      "generated_answer": "He turned face on the February 24, 1990 episode of Superstars.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Concise and directly responsive fact about Big Boss Man",
+        "raw_response": "{\"score\": 5, \"reason\": \"Concise and directly responsive fact about Big Boss Man\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_e8265d6ac3e24cecad30022bfbefe6fe_0_t6",
+      "question": "Did he have any notable debates?",
+      "generated_answer": "Searle had a notable debate with Derrida.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which mentions Searle's debate with Derrida.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which mentions Searle's debate with Derrida.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_ac5f94d5556c46bca7e8b6b79564a8e7_0_t4",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Christie was considered for the roles of Secretary of Homeland Security and Secretary of Veterans Affairs, but turned them down. He was also on the shortlist for vice-presidential running mate alongside Newt Gingrich and Mike Pence.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, specifically Evidence 1 and Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, specifically Evidence 1 and Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not address the question about interesting aspects of the article, but rather provides unrelated information about Christie's past roles.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not address the question about interesting aspects of the article, but rather provides unrelated information about Christie's past roles.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_239885d56720427eb024f34ae398f554_0_t0",
+      "question": "what is something she was criticised for?",
+      "generated_answer": "Her confrontational tactics in dealing with the authorities.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1 and Evidence 2",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1 and Evidence 2\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies a fact about criticism",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies a fact about criticism\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_239885d56720427eb024f34ae398f554_0_t3",
+      "question": "what was the tactic they used?",
+      "generated_answer": "breaking into vacant homes",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly stated in Evidence 3 as the tactic used by the group.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly stated in Evidence 3 as the tactic used by the group.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "off-topic",
+        "raw_response": "{\"score\": 1, \"reason\": \"off-topic\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_a722bf043d454060b25ef2d81081e05c_1_t6",
+      "question": "What was done with those fund?s?",
+      "generated_answer": "Most of these funds were allegedly stolen by people from Yeltsin's circle and placed in foreign banks.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that Yeltsin's opponents allege that most of the funds were stolen by people from Yeltsin's circle and placed in foreign banks.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that Yeltsin's opponents allege that most of the funds were stolen by people from Yeltsin's circle and placed in foreign banks.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "Off-topic; the answer does not directly address what was done with the funds, but rather who allegedly stole them.",
+        "raw_response": "{\"score\": 1, \"reason\": \"Off-topic; the answer does not directly address what was done with the funds, but rather who allegedly stole them.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_7f124622e90a43a190f2614e3d7a3f27_0_t0",
+      "question": "When did he join the military?",
+      "generated_answer": "July 2, 1962.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1, which states that Clark's military career began on July 2, 1962, when he entered the United States Military Academy at West Point.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1, which states that Clark's military career began on July 2, 1962, when he entered the United States Military Academy at West Point.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4acba23359764136b51b9a49cc4deff1_0_t2",
+      "question": "Did anyone else accuse spacey of sexual misconduct?",
+      "generated_answer": "Yes, 15 others came forward alleging similar abuse, including journalist Heather Unruh, Norwegian author and Royal Family member Ari Behn, filmmaker Tony Montana, actor Roberto Cavazos, Richard Dreyfuss's son Harry, and eight people who worked on House of Cards.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which lists 15 individuals who came forward with allegations of similar abuse against Spacey.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which lists 15 individuals who came forward with allegations of similar abuse against Spacey.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4f603d42ef84481aaec76d50b65c5c13_1_t2",
+      "question": "What other things has Noah done?",
+      "generated_answer": "Trevor Noah implemented stylistic changes to the show, with an updated set, new graphics, and his monologue sometimes taking place while standing in front of a screen. He also increased the usage of more millennial-based references, impersonations, and characterizations for his comedy on the show. Additionally, he brought three new correspondents to the show: Roy Wood Jr., Desi Lydic, and Ronny Chieng. In 2017, more correspondents were added, including Michael Kosta as the Senior Constitutional Correspondent and Senior American Correspondent, and Dulce Sloan as the Senior Fashion Correspondent.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly answers the question by listing specific actions and accomplishments of Noah.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly answers the question by listing specific actions and accomplishments of Noah.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_0cd8374d8a614e3083674c49ae1b3a0c_1_t7",
+      "question": "How long was she married to Russaw?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the length of time Faith was married to Russaw, but the evidence does not provide a direct answer to this question. The evidence mentions the dates of their marriage and the birth of their children, but it does not specify the duration of their marriage.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the length of time Faith was married to Russaw, but the evidence does not provide a direct answer to this question. The evidence mentions the dates of their marriage and the birth of their children, but it does not specify the duration of their marriage.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_f16b10dbf2d54c7c9553045b0eff4f97_1_t3",
+      "question": "Did he always stay faithful to his religious upbringing?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks about his faithfulness to his religious upbringing, but the evidence does not provide any information about his personal beliefs or practices, only his musical and artistic endeavors.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks about his faithfulness to his religious upbringing, but the evidence does not provide any information about his personal beliefs or practices, only his musical and artistic endeavors.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_01e52333288f47fcb1e611c5385ffe29_1_t1",
+      "question": "What was included in this plague?",
+      "generated_answer": "The plague included a significant number of deaths, with 300 people buried in St Olave's churchyard.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which states that 300 people had been buried in St Olave's churchyard.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which states that 300 people had been buried in St Olave's churchyard.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies a specific fact about the plague",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies a specific fact about the plague\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_572c48f92e69426d888da30378eb1ee9_0_t5",
+      "question": "what was notable about her resuurection?",
+      "generated_answer": "Jamie resurrected her, reaching back through time to stop her spirit passing into the afterlife.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which states that Jamie 'reaching back through time to stop her spirit passing into the afterlife' was the method used for Betsy's resurrection.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which states that Jamie 'reaching back through time to stop her spirit passing into the afterlife' was the method used for Betsy's resurrection.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not directly address the question about what was notable about her resurrection.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not directly address the question about what was notable about her resurrection.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_20ee6a2279e7499b9341cf357875ff11_0_t2",
+      "question": "What were they questioned about?",
+      "generated_answer": "Erskine May and Bradlaugh himself were questioned by the Committee, with Bradlaugh arguing that, should the Committee decide he had no right to affirm, he would take the oath and regard it as binding on his conscience.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, which states that Erskine May and Bradlaugh were questioned by the Committee.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, which states that Erskine May and Bradlaugh were questioned by the Committee.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not directly address the question about what they were questioned about.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not directly address the question about what they were questioned about.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_bdfc80a3af3c445e96fb1f65d6692833_0_t0",
+      "question": "What were some songs on the Velociraptor album?",
+      "generated_answer": "Switchblade Smiles\", \"Velociraptor\", \"La Fee Verte\", \"Days Are Forgotten\", and \"Goodbye Kiss\" were some songs on the Velociraptor album.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All songs mentioned are directly supported by the evidence as being part of the Velociraptor album.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All songs mentioned are directly supported by the evidence as being part of the Velociraptor album.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly lists song titles on the album",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly lists song titles on the album\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4815dacd72a145519e1abb7e2c90ca7d_0_t10",
+      "question": "Did he ever record himself singing a song?",
+      "generated_answer": "A recording of him singing \"Precious Lord, Take My Hand\" a cappella was played at his funeral.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that a recording of him singing 'Precious Lord, Take My Hand' a cappella was played at his funeral.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that a recording of him singing 'Precious Lord, Take My Hand' a cappella was played at his funeral.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_771624db47964ddeb9fe8bc6d2ff1c01_1_t3",
+      "question": "What made him come out of exile?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence does not provide any information about what made Zahir Shah come out of exile.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence does not provide any information about what made Zahir Shah come out of exile.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of information",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_973af27aaf7049b88c7ac831417b495d_0_t2",
+      "question": "Did Steve Martin make an impression on the current president?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is about the current president, but the evidence provided does not mention any information about the current president or Steve Martin's interaction with them.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is about the current president, but the evidence provided does not mention any information about the current president or Steve Martin's interaction with them.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_f90b474821d7408e8f650ce2c0af0ca4_1_t2",
+      "question": "What kind of topics did the show cover?",
+      "generated_answer": "Politics and current events, as well as conservative talk and opinion.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, which mentions Limbaugh's show as 'conservative talk radio programming' and that he was the 'most trusted news personality in the nation'.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, which mentions Limbaugh's show as 'conservative talk radio programming' and that he was the 'most trusted news personality in the nation'.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_912832bc46a5451381275ef4f5c70a33_1_t5",
+      "question": "Did they tour with this album",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence does not support a direct answer about touring with the album, as it only mentions a few shows in Sweden and does not explicitly state that these shows were part of a tour with the album.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence does not support a direct answer about touring with the album, as it only mentions a few shows in Sweden and does not explicitly state that these shows were part of a tour with the album.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing tour information",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing tour information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_dc45ec46ac74469694ea2793613463bd_1_t2",
+      "question": "Who is listed as his family?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for 'who is listed as his family', but the evidence does not provide any information about his family members. It only mentions his birth name and his alias, but does not mention any family members.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for 'who is listed as his family', but the evidence does not provide any information about his family members. It only mentions his birth name and his alias, but does not mention any family members.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing information",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_74c8ce06e1ac4cf19fdcbef6e9824782_0_t5",
+      "question": "What can you tell me about his education?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence does not mention Shermer's education at all.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence does not mention Shermer's education at all.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of information",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_aee0a21bfbbd4a35b24924b0b130b141_1_t3",
+      "question": "were they successful",
+      "generated_answer": "They enjoyed some mainstream success when they entered the singles charts with \"Si Tu Dois Partir\", a French-language version of Bob Dylan's \"If You Gotta Go, Go Now\".",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which states that Fairport Convention 'enjoyed some mainstream success' when they entered the singles charts with 'Si Tu Dois Partir'.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which states that Fairport Convention 'enjoyed some mainstream success' when they entered the singles charts with 'Si Tu Dois Partir'.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 2,
+        "reason": "The answer is partially relevant, but does not directly address the question of success. It provides a specific example of success, but does not confirm or deny overall success.",
+        "raw_response": "{\"score\": 2, \"reason\": \"The answer is partially relevant, but does not directly address the question of success. It provides a specific example of success, but does not confirm or deny overall success.\"}",
+        "normalized_score": 0.25
+      }
+    },
+    {
+      "example_id": "C_7d9eebd9b0e548f08eb64cbdf717df35_1_t0",
+      "question": "What is the name of the fictional biography",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the name of a fictional biography, but the evidence provided does not mention a specific biography. The evidence only provides information about Bertie Wooster's life and family, but does not mention a biography. Therefore, the answer is unanswerable based on the provided evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the name of a fictional biography, but the evidence provided does not mention a specific biography. The evidence only provides information about Bertie Wooster's life and family, but does not mention a biography. Therefore, the answer is unanswerable based on the provided evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing a specific answer",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing a specific answer\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_9ca6be24ee474446930ce094073f31c2_0_t6",
+      "question": "what did he do afterward?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for an action taken by Joko Widodo after a specific event, but the evidence does not provide information about what he did afterward. The evidence only mentions his administration's plans and allocations for infrastructure development, but does not provide any information about his personal actions or decisions after the event.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for an action taken by Joko Widodo after a specific event, but the evidence does not provide information about what he did afterward. The evidence only mentions his administration's plans and allocations for infrastructure development, but does not provide any information about his personal actions or decisions after the event.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_9f242519ee2742d091c874d56dd33f10_1_t2",
+      "question": "What were the unsuccessful films that were released at this time?",
+      "generated_answer": "Pudhiya Geethai, Parwana, Suno Sasurjee, Naani, Vaada, Zameer: The Fire Within, Narasimhudu, Mere Jeevan Saathi, Humko Tumse Pyaar Hai, and Ankahee.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All films listed are supported by the evidence as being released during the specified time period and being unsuccessful.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All films listed are supported by the evidence as being released during the specified time period and being unsuccessful.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "list of unsuccessful films",
+        "raw_response": "{\"score\": 5, \"reason\": \"list of unsuccessful films\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_8ed7e711f13b4474891dca6e5c1764d0_1_t3",
+      "question": "What was interesting or unique about his stage work?",
+      "generated_answer": "He played the starring role of Tevye in Fiddler on the Roof, which toured for eight weeks, and the part was like a \"homecoming\" for him. He also starred as Arthur Goldman in The Man in the Glass Booth at the Old Globe Theater in San Diego, and as Randle McMurphy in One Flew Over the Cuckoo's Nest, where he took over as director and insisted on having tattoos.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific, salient facts about his stage work",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific, salient facts about his stage work\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_46e38bc1bad2477794a447748d47fd51_1_t5",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "The trio became known for often not being able to easily get along with one another and working increasingly separately.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "This claim is directly supported by the evidence, specifically Evidence 1.",
+        "raw_response": "{\"score\": 5, \"reason\": \"This claim is directly supported by the evidence, specifically Evidence 1.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not address the question about interesting aspects of the article, but rather provides a fact about the trio's dynamics.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not address the question about interesting aspects of the article, but rather provides a fact about the trio's dynamics.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_bdfc80a3af3c445e96fb1f65d6692833_1_t2",
+      "question": "Did they find success in that?",
+      "generated_answer": "They found success, as the album reached No. 1 in the UK Albums Chart, spent two weeks there, was shortlisted for the 2009 Mercury Prize, and was named 'Best Album' at the 2009 Q Awards.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly responds with specific facts about the album's success",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly responds with specific facts about the album's success\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_721c2ff2b119415c901a3cd1ec2beb28_1_t5",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Ross was one of the supporters of Sir William Osler in the founding of the History of Medicine Society in 1912, and in 1913 was involved in other activities. He also initiated organisations, which proved to be well established, for fighting malaria in India and Sri Lanka.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the supplied evidence. Evidence 1 mentions Ross's involvement in the founding of the History of Medicine Society in 1912, and Evidence 2 mentions his involvement in other activities in 1913, although it does not specify what those activities were. Evidence 2 also mentions Ross's initiation of organisations for fighting malaria in India and Sri Lanka, which is consistent with the answer.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the supplied evidence. Evidence 1 mentions Ross's involvement in the founding of the History of Medicine Society in 1912, and Evidence 2 mentions his involvement in other activities in 1913, although it does not specify what those activities were. Evidence 2 also mentions Ross's initiation of organisations for fighting malaria in India and Sri Lanka, which is consistent with the answer.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 2,
+        "reason": "The answer is partially relevant, but does not directly address the question about interesting aspects of the article.",
+        "raw_response": "{\"score\": 2, \"reason\": \"The answer is partially relevant, but does not directly address the question about interesting aspects of the article.\"}",
+        "normalized_score": 0.25
+      }
+    },
+    {
+      "example_id": "C_1873c4f81ac24c6980a3235172ccebab_0_t1",
+      "question": "what was special about the duel?",
+      "generated_answer": "Arima Kihei was arrogant and overly eager to battle, and not a terribly talented swordsman.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "This claim is directly supported by the evidence in Evidence 3, which describes Arima Kihei's behavior and skills during the duel.",
+        "raw_response": "{\"score\": 5, \"reason\": \"This claim is directly supported by the evidence in Evidence 3, which describes Arima Kihei's behavior and skills during the duel.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not directly address what was special about the duel.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not directly address what was special about the duel.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_ea6b0ffc80bb47eeafda37d4f9386900_0_t7",
+      "question": "Who did she act alongside in that movie ?",
+      "generated_answer": "Ranbir Kapoor and Anushka Sharma.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which mentions that Aishwarya Rai acted alongside Ranbir Kapoor and Anushka Sharma in the movie Ae Dil Hai Mushkil.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which mentions that Aishwarya Rai acted alongside Ranbir Kapoor and Anushka Sharma in the movie Ae Dil Hai Mushkil.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_5584021b4d8541308fb1a14fab2f6642_0_t2",
+      "question": "What were some of the political topics he was passionate about?",
+      "generated_answer": "Criticism of big government, liberalism, and liberal activism, as well as accusations of liberal bias in the mainstream news media. Concerns about national identity, including the importance of borders, language, and culture. Criticism of Barack Obama as a \"quasi-pseudo-crypto Marxist\" and a possible foreign usurper. Support for wildlife preservation.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly addresses the question with specific examples of his political passions.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly addresses the question with specific examples of his political passions.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_050a40ff55ed4bb79eb83fac1e62f98a_1_t3",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Sondheim spent several summers at Camp Androscoggin, and his interest in theatre was sparked by a Broadway musical he saw at the age of nine. He was born into a Jewish family in New York City, and his parents' divorce had a significant impact on his life, leading to him being raised by his mother in a luxurious but emotionally isolated environment.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not address the question about interesting aspects of the article, but rather provides biographical information about Sondheim.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not address the question about interesting aspects of the article, but rather provides biographical information about Sondheim.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_85149b67e8d24a26b7d658d27552f3b0_1_t4",
+      "question": "Did they win any awards?",
+      "generated_answer": "They won no awards mentioned in the evidence.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, which does not mention any awards won by the Righteous Brothers.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, which does not mention any awards won by the Righteous Brothers.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention with justification",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention with justification\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_b57725f0b0b0415181f2adf09103889b_1_t6",
+      "question": "What else did she say",
+      "generated_answer": "She said that the United States had increasingly ignored the significance of the United Nations and became increasingly isolated, which was problematic because \"relative isolation in a body like the United Nations is a sign of impotence.\" She also noted that the institution whose majorities claim the right to decide--for the world--what is legitimate and what is illegitimate was the United Nations.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the supplied evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the supplied evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly quotes additional statements made by her.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly quotes additional statements made by her.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_ad0d42cc2462422fbf95d2b24530516c_0_t1",
+      "question": "Was he an injured serviceman?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is asking whether Prince Harry was an injured serviceman, but the evidence provided does not mention Prince Harry as an injured serviceman. It mentions him helping injured personnel and supporting wounded service personnel, but it does not indicate that he is one of them.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is asking whether Prince Harry was an injured serviceman, but the evidence provided does not mention Prince Harry as an injured serviceman. It mentions him helping injured personnel and supporting wounded service personnel, but it does not indicate that he is one of them.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_fa01ebe713ce45dea1161a324de649cb_0_t4",
+      "question": "What is an interesting fact about Bocelli and Romanza?",
+      "generated_answer": "Bocelli recorded a Portuguese version of \"Vivo per lei\" with Brazilian singer Sandy for his 1997 compilation album, Romanza.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 3, which states that Bocelli recorded a Portuguese version of 'Vivo per lei' with Brazilian singer Sandy for his 1997 compilation album, Romanza.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 3, which states that Bocelli recorded a Portuguese version of 'Vivo per lei' with Brazilian singer Sandy for his 1997 compilation album, Romanza.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Concise and directly responsive fact about Bocelli and Romanza",
+        "raw_response": "{\"score\": 5, \"reason\": \"Concise and directly responsive fact about Bocelli and Romanza\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_e38d18bd71164013897e7c94546c66c1_1_t4",
+      "question": "Who is Dian Belmont?",
+      "generated_answer": "Dian Belmont is the girlfriend of the Sandman, and she is also the aunt of Sandy the Golden Boy.",
+      "faithfulness": {
+        "score": 4,
+        "reason": "The answer is mostly supported by the evidence, but the claim that Dian Belmont is the aunt of Sandy the Golden Boy is not directly stated in the evidence. It is only mentioned that Sandy is the nephew of Dian Belmont.",
+        "raw_response": "{\"score\": 4, \"reason\": \"The answer is mostly supported by the evidence, but the claim that Dian Belmont is the aunt of Sandy the Golden Boy is not directly stated in the evidence. It is only mentioned that Sandy is the nephew of Dian Belmont.\"}",
+        "normalized_score": 0.75
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_ba993401ee25466c97eac9561df6540f_1_t7",
+      "question": "What is interesting about her career?",
+      "generated_answer": "She made a special appearance in the song \"Deewangi Deewangi\" from the 2007 melodrama Om Shanti Om, and also ventured into voice acting, voicing for her younger sister Kareena in the 2012 action thriller Bodyguard.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, specifically Evidence 1 and Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, specifically Evidence 1 and Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific, salient facts about her career",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific, salient facts about her career\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_ed9a41f1116a4227b8af50e803362503_1_t6",
+      "question": "when was he born?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence does not mention Theodore's birthdate.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence does not mention Theodore's birthdate.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing birthdate information",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing birthdate information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_86015433fc7948de858e4b8cff48d776_0_t1",
+      "question": "Why did he want to hurt him in any capacity?",
+      "generated_answer": "Pratt stated he only wanted to injure, not kill, Verwoerd.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Direct quote from evidence supports the answer.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Direct quote from evidence supports the answer.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly addresses the question of motivation",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly addresses the question of motivation\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_f0555dd820d84564a189474bbfffd4a1_1_t0",
+      "question": "What is some voice work he's done?",
+      "generated_answer": "He played Jim Brockmire, a legendary baseball announcer, in the Funny or Die web-series Gamechangers, and has since appeared as Brockmire on the NFL Network's The Rich Eisen Podcast.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the evidence, specifically Evidence 2 and Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the evidence, specifically Evidence 2 and Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about his acting roles, not specifically about voice work.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about his acting roles, not specifically about voice work.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_4c961fa681534468b0b85647f4a4974a_1_t6",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Green for All launched the Green-Collar Cities Program to help cities build local green economies and started the Green for All Capital Access Program to assist green entrepreneurs.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which states that Green for All launched the Green-Collar Cities Program and the Green for All Capital Access Program.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which states that Green for All launched the Green-Collar Cities Program and the Green for All Capital Access Program.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not address the question about interesting aspects of the article.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not address the question about interesting aspects of the article.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_0bad104c7bae47e58107815068d9a595_0_t3",
+      "question": "when did they get married?",
+      "generated_answer": "January 25, 1933.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 2, which states they were married on January 25, 1933, in Erie, Pennsylvania.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 2, which states they were married on January 25, 1933, in Erie, Pennsylvania.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4e9f75b18db0499db6826767e9390886_1_t7",
+      "question": "WHich kind of warrior was he regarded as?",
+      "generated_answer": "Conscientious objector.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence directly states that Keynes applied for exemption as a conscientious objector.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence directly states that Keynes applied for exemption as a conscientious objector.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "Off-topic and unrelated to the question about the kind of warrior he was regarded as.",
+        "raw_response": "{\"score\": 1, \"reason\": \"Off-topic and unrelated to the question about the kind of warrior he was regarded as.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_b8fa5e017a84478da094849cdfa0a5cd_0_t2",
+      "question": "Was there any specific thing about the film that people didn't like?",
+      "generated_answer": "The film's graphic and exploitative content, as well as its portrayal of people with physical disabilities, were specific things that people didn't like about it.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, which mentions that the film was 'highly critical of the film, but expressed outrage and revulsion' and that it was 'sumptuously mounted but a sickening and morbid picture'.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, which mentions that the film was 'highly critical of the film, but expressed outrage and revulsion' and that it was 'sumptuously mounted but a sickening and morbid picture'.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific criticisms of the film",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific criticisms of the film\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_e78f7c1005d249ae9532f26a9fc1e935_1_t1",
+      "question": "What role did he play?",
+      "generated_answer": "Raoul in The Phantom of the Opera at Her Majesty's Theatre in 1992.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is a name and a title, but it does not directly address the question about the role he played.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is a name and a title, but it does not directly address the question about the role he played.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_32f044eea42f42bd8b8242af7836aaaf_1_t0",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Many successful stallions are inbred, in part because this can make it easier to pass on dominant characteristics. Notable sires that are inbred to Northern Dancer include Oasis Dream, Rock of Gibraltar, Hernando, Spinning World, and Redoute's Choice.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 2, which lists several notable sires that are inbred to Northern Dancer.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 2, which lists several notable sires that are inbred to Northern Dancer.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about inbreeding in horses, but it does not address the question about interesting aspects of the article.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about inbreeding in horses, but it does not address the question about interesting aspects of the article.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_ba97b5082590467f9fcb6e7e94112bb4_1_t0",
+      "question": "When was the band originally formed?",
+      "generated_answer": "1970",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly stated in Evidence 1",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly stated in Evidence 1\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_87d3aee598f04798b16d7b66bb341626_1_t0",
+      "question": "Is there a written biography?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for the existence of a written biography, but the evidence does not provide any information about the existence or non-existence of a written biography. It only provides biographical information about Clarence Leonidas Fender's life, but does not mention a written biography.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for the existence of a written biography, but the evidence does not provide any information about the existence or non-existence of a written biography. It only provides biographical information about Clarence Leonidas Fender's life, but does not mention a written biography.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing a written biography",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing a written biography\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_538a03f808594d709acca8b640c398c6_1_t1",
+      "question": "What criticisms did he receive?",
+      "generated_answer": "His voice was described as average or limited, and his appeal was thought to be based on image rather than his voice itself.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that Rouvas' detractors have criticized his voice as average, or limited, and that his appeal is based on image.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that Rouvas' detractors have criticized his voice as average, or limited, and that his appeal is based on image.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific criticisms of his voice and appeal",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific criticisms of his voice and appeal\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_f0caee6e7a294745a11a58d9005ccd4f_1_t0",
+      "question": "what was her life?",
+      "generated_answer": "Angela Davis was born in Birmingham, Alabama, and grew up in a neighborhood marked by racial intimidation. Her family was involved in the Civil Rights Movement, and she was exposed to communist organizers and thinkers from a young age. She was involved in her church youth group and the Girl Scouts, where she protested racial segregation. She attended an integrated school in the North, where she was introduced to socialism and communism, and was recruited by a Communist youth group.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is a lengthy biography, but it does not directly answer the question 'what was her life?'",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is a lengthy biography, but it does not directly answer the question 'what was her life?'\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_1a7913cc22c34b79835901e7d70fbebe_0_t10",
+      "question": "How press and people saw all these?",
+      "generated_answer": "Supporters of Pinochet kicked and insulted Francisco Cuadrado Prats, who spat on the coffin, and celebrated his death in Alameda Avenue. Meanwhile, outside the Military Hospital, supporters of Pinochet grieved.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is fully supported by the evidence, specifically Evidence 2, which describes the events at the Military Academy in Las Condes.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is fully supported by the evidence, specifically Evidence 2, which describes the events at the Military Academy in Las Condes.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer describes a scene, but does not directly address how the press and people saw it.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer describes a scene, but does not directly address how the press and people saw it.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_538a03f808594d709acca8b640c398c6_0_t5",
+      "question": "What other films has he been in?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks for other films he has been in, but the evidence only mentions one film, Alter Ego, and does not provide information about other films he has been in.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks for other films he has been in, but the evidence only mentions one film, Alter Ego, and does not provide information about other films he has been in.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of information about the person's filmography",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of information about the person's filmography\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_fa01ebe713ce45dea1161a324de649cb_0_t6",
+      "question": "Did Bocelli ever sing with other people?",
+      "generated_answer": "Yes.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Evidence 1 and 3 support the claim that Bocelli sang duets with Sarah Brightman, Marta Sanchez, Giorgia, Helene Segara, and Sandy.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Evidence 1 and 3 support the claim that Bocelli sang duets with Sarah Brightman, Marta Sanchez, Giorgia, Helene Segara, and Sandy.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Direct yes/no response to the question",
+        "raw_response": "{\"score\": 5, \"reason\": \"Direct yes/no response to the question\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_7f124622e90a43a190f2614e3d7a3f27_0_t3",
+      "question": "Was he known for anything ?",
+      "generated_answer": "He was a valedictorian of West Point and graduated first in his class.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 2 and Evidence 3.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 2 and Evidence 3.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_b2024f6d97cd4bd1a09495a08923bc01_0_t7",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Forte's family is very close to him, and his mother has been involved in his film career. He has also been open about his obsessive-compulsive disorder (OCD) and has discussed it in interviews. Additionally, he has been involved in charity work, including being a supporter of the camp Wampler's Kids and recording a promotional piece at SNL with Will Ferrell.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence provided.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence provided.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "The answer provides specific, salient facts about the article, addressing the user's request for interesting aspects.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer provides specific, salient facts about the article, addressing the user's request for interesting aspects.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_fc4c82b0af35482fab9eb9444c0d9be1_1_t2",
+      "question": "Where or when did she win her first title?",
+      "generated_answer": "The Faber Grand Prix in Hanover.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence directly states that Williams 'rebounded at the Faber Grand Prix in Hanover, defeating Graf for the first time in the semifinals before losing the final to No. 3 Novotna.'",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence directly states that Williams 'rebounded at the Faber Grand Prix in Hanover, defeating Graf for the first time in the semifinals before losing the final to No. 3 Novotna.'\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_1c9d0ed95624418ba62ee67fd51ac950_0_t8",
+      "question": "Did he attempt the records with anyone else?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks if Branson attempted records with anyone else, but the evidence does not provide information about Branson attempting records with others, it only mentions him attempting records with specific individuals in specific instances.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks if Branson attempted records with anyone else, but the evidence does not provide information about Branson attempting records with others, it only mentions him attempting records with specific individuals in specific instances.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_835d8effe41a4f00a8af780411e70544_1_t1",
+      "question": "when did it change?",
+      "generated_answer": "The late twentieth century.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that the term 'Indigenous people' began to be used to describe a legal category in indigenous law created in international and national legislations during the late twentieth century.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that the term 'Indigenous people' began to be used to describe a legal category in indigenous law created in international and national legislations during the late twentieth century.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 2,
+        "reason": "Answer is relevant but lacks specificity regarding what changed.",
+        "raw_response": "{\"score\": 2, \"reason\": \"Answer is relevant but lacks specificity regarding what changed.\"}",
+        "normalized_score": 0.25
+      }
+    },
+    {
+      "example_id": "C_486f7ef7b22b4b4bba538d2df7ebf5dc_0_t8",
+      "question": "did they win",
+      "generated_answer": "They won the first game, but lost the second game.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence in Evidence 3, which states that they defeated a team of former Philippine Basketball Association stars in the first game, but lost to the Philippine national basketball team in the second game.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence in Evidence 3, which states that they defeated a team of former Philippine Basketball Association stars in the first game, but lost to the Philippine national basketball team in the second game.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "answer is off-topic, does not directly address the question",
+        "raw_response": "{\"score\": 1, \"reason\": \"answer is off-topic, does not directly address the question\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_2c9aeb60169c4d519cea286706fac57a_1_t1",
+      "question": "were they going out there to be missionaries, too?",
+      "generated_answer": "Yes.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence explicitly states that the Whitmans, along with other missionaries, joined a caravan of fur traders and traveled west, indicating their intention to establish missions.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence explicitly states that the Whitmans, along with other missionaries, joined a caravan of fur traders and traveled west, indicating their intention to establish missions.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "direct yes/no response",
+        "raw_response": "{\"score\": 5, \"reason\": \"direct yes/no response\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4e9f75b18db0499db6826767e9390886_0_t0",
+      "question": "What role did Keynes play in the Second World War?",
+      "generated_answer": "Keynes argued that the war effort should be largely financed by higher taxation and compulsory saving, rather than deficit spending, to avoid inflation. He was proposed to fill a vacancy in the Court of Directors of the Bank of England in September 1941 and carried out a full term from the following April. He was rewarded for his service with a hereditary peerage in June 1942 and took his seat in the House of Lords. Keynes was also heavily involved in the mid-1944 negotiations that established the Bretton Woods system, leading the British delegation and chairing the World Bank commission.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Directly answers the question with specific details about Keynes' role in the Second World War",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly answers the question with specific details about Keynes' role in the Second World War\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_0e6b9b285b4048d4babb088e33c46ea1_1_t6",
+      "question": "Where did the name of the album come from?",
+      "generated_answer": "The electronic, synthesized dance sounds that Grant was looking for and experimented with in Veira's studio formed much of the backdrop to his second album Pale Green Ghosts.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by the evidence, specifically Evidence 2, which states that the electronic, synthesized dance sounds that Grant was looking for and experimented with in Veira's studio formed much of the backdrop to his second album Pale Green Ghosts.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by the evidence, specifically Evidence 2, which states that the electronic, synthesized dance sounds that Grant was looking for and experimented with in Veira's studio formed much of the backdrop to his second album Pale Green Ghosts.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not directly address the question about the origin of the album's name.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not directly address the question about the origin of the album's name.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_b5abd21a281e4ee38146567e0fb6800c_0_t2",
+      "question": "Did they win any awards for this album?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks if they won any awards for the album, but the evidence does not mention any awards or nominations for G N' R Lies.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks if they won any awards for the album, but the evidence does not mention any awards or nominations for G N' R Lies.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_8ed1b155c184496f8a2f9494f06eec37_0_t10",
+      "question": "where did she come up with the name?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question asks where she came up with the name, but the evidence does not provide any information about the origin of the name.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question asks where she came up with the name, but the evidence does not provide any information about the origin of the name.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention justified by lack of evidence",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention justified by lack of evidence\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_7f124622e90a43a190f2614e3d7a3f27_0_t1",
+      "question": "Which branch did he join?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is unanswerable because the evidence does not mention the branch he joined, but rather his education and military career after joining.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is unanswerable because the evidence does not mention the branch he joined, but rather his education and military career after joining.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Abstention justified by lack of information",
+        "raw_response": "{\"score\": 4, \"reason\": \"Abstention justified by lack of information\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_4256a24508514d5cab9ece34f8fd1aa2_1_t7",
+      "question": "what was the concert for?",
+      "generated_answer": "The concert on July 11, 2010, in Gulf Shores, Alabama, was for the BP oil disaster in the Gulf.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence directly states that the concert was Buffett's response to the BP oil disaster in the Gulf.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence directly states that the concert was Buffett's response to the BP oil disaster in the Gulf.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_1873c4f81ac24c6980a3235172ccebab_0_t2",
+      "question": "did he duel with anyone else?",
+      "generated_answer": "At the age of sixteen I defeated a powerful adept by the name of Akiyama, who came from Tajima Province.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The answer is directly supported by Evidence 1, which states that Musashi defeated Akiyama at the age of sixteen.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The answer is directly supported by Evidence 1, which states that Musashi defeated Akiyama at the age of sixteen.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer is about a different event and does not address the question about dueling with someone else.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer is about a different event and does not address the question about dueling with someone else.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_39192746e949490b961b3d405735a703_1_t3",
+      "question": "Where did he go to school?",
+      "generated_answer": "The Kent School and the Rhode Island School of Design (RISD).",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Both claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Both claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_68dd4a1f4dcc43109ff9c6b20dd9d462_0_t7",
+      "question": "Did he win any awards?",
+      "generated_answer": "Yes, he won awards.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence supports the claim that Brydon has had a successful career, but it does not explicitly mention awards. However, it does mention that his series 'Marion and Geoff' was commercially successful, and that his charity single '(Barry) Islands in the Stream' reached No.1 in the UK singles chart. This suggests that Brydon has achieved recognition and success in his field, which is often accompanied by awards.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence supports the claim that Brydon has had a successful career, but it does not explicitly mention awards. However, it does mention that his series 'Marion and Geoff' was commercially successful, and that his charity single '(Barry) Islands in the Stream' reached No.1 in the UK singles chart. This suggests that Brydon has achieved recognition and success in his field, which is often accompanied by awards.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Concise yes/no response directly answering the question.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Concise yes/no response directly answering the question.\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_4898bbdddc5e4037a7f16010604b689e_0_t10",
+      "question": "Are there any other interesting aspects about this article?",
+      "generated_answer": "Ray Price's arrest for possession of marijuana in 1999, which earned him $5 million in free publicity according to his own estimate, and his later performances on the Fox News show Huckabee in 2009, including a duet with Willie Nelson, are other interesting aspects of his career.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific, salient facts about the article's content",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific, salient facts about the article's content\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_30df15ad1b804f22804838c6d651f28d_0_t0",
+      "question": "What are some of Groban's famous performances?",
+      "generated_answer": "Josh Groban performed with Herbie Hancock at Feeding America's Rally Against Hunger in Washington DC on January 19, 2009. He also performed the Star Spangled Banner at the 2010 BCS National Championship Game on January 7, 2010, with Flea. Additionally, he performed at the 2008 Grammy Awards with Andrea Bocelli, and at the Concert for Diana with Sarah Brightman on July 1, 2007.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "All claims are directly supported by the evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"All claims are directly supported by the evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "Specific, relevant examples of Groban's famous performances",
+        "raw_response": "{\"score\": 5, \"reason\": \"Specific, relevant examples of Groban's famous performances\"}",
+        "normalized_score": 1.0
+      }
+    },
+    {
+      "example_id": "C_03a79df9161c40c8853858f001fb0a1c_0_t7",
+      "question": "What did he do at that school?",
+      "generated_answer": "He taught his father's system to the instructors.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Supported by Evidence 2, which states that Bell 'proved successful in training the school's instructors'.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Supported by Evidence 2, which states that Bell 'proved successful in training the school's instructors'.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 1,
+        "reason": "The answer does not directly address what he did at the school, but rather what he did with the instructors.",
+        "raw_response": "{\"score\": 1, \"reason\": \"The answer does not directly address what he did at the school, but rather what he did with the instructors.\"}",
+        "normalized_score": 0.0
+      }
+    },
+    {
+      "example_id": "C_1c71fd34b40840ed8f37cca38f8ef385_0_t3",
+      "question": "What caused his death?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The evidence does not provide a direct answer to the cause of Sinatra's death, only mentioning that he died after a heart attack.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The evidence does not provide a direct answer to the cause of Sinatra's death, only mentioning that he died after a heart attack.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "clear abstention from providing information about the cause of death",
+        "raw_response": "{\"score\": 4, \"reason\": \"clear abstention from providing information about the cause of death\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_3b1946acb94349afadcf76ed7af2e227_0_t1",
+      "question": "Did he resign after this?",
+      "generated_answer": "Unanswerable",
+      "faithfulness": {
+        "score": 5,
+        "reason": "The question is asking about an event that occurred after the court-martial, but the evidence does not provide information about Fremont's actions after the court-martial. The evidence only mentions that Fremont resigned his commission in protest after receiving a partial pardon from Polk, but this occurred before the court-martial. Therefore, the answer is unanswerable based on the provided evidence.",
+        "raw_response": "{\"score\": 5, \"reason\": \"The question is asking about an event that occurred after the court-martial, but the evidence does not provide information about Fremont's actions after the court-martial. The evidence only mentions that Fremont resigned his commission in protest after receiving a partial pardon from Polk, but this occurred before the court-martial. Therefore, the answer is unanswerable based on the provided evidence.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 4,
+        "reason": "Clear abstention from providing information about the event in question.",
+        "raw_response": "{\"score\": 4, \"reason\": \"Clear abstention from providing information about the event in question.\"}",
+        "normalized_score": 0.75
+      }
+    },
+    {
+      "example_id": "C_1c71fd34b40840ed8f37cca38f8ef385_0_t1",
+      "question": "Where did he pass away?",
+      "generated_answer": "Cedars-Sinai Medical Center in Los Angeles.",
+      "faithfulness": {
+        "score": 5,
+        "reason": "Directly supported by Evidence 1.",
+        "raw_response": "{\"score\": 5, \"reason\": \"Directly supported by Evidence 1.\"}",
+        "normalized_score": 1.0
+      },
+      "answer_relevance": {
+        "score": 5,
+        "reason": "directly supplies the requested fact",
+        "raw_response": "{\"score\": 5, \"reason\": \"directly supplies the requested fact\"}",
+        "normalized_score": 1.0
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "example_id": "C_207b6af621e445289ae79262dfc3f3cb_0_t1",
+      "reason": "Could not communicate with Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)"
+    }
+  ],
+  "metadata": {
+    "created_utc": "2026-12-16T09:13:00.627192+00:00",
+    "judge_model": "llama3.1:8b",
+    "ollama_url": "http://localhost:11434",
+    "input": "outputs/pipeline_b_100_rerun.json",
+    "rubric": "Faithfulness is judged against retrieved evidence; relevance is judged from question and answer only."
+  }
+}

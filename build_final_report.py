@@ -1,0 +1,169 @@
+"""Create the Group 101 submission report from the supplied Word template."""
+
+from pathlib import Path
+from shutil import copy2
+
+from docx import Document
+
+
+ROOT = Path(__file__).resolve().parent
+TEMPLATE = ROOT / "report_work" / "Assignment_1_Report_PS23_101.docx"
+OUTPUT = ROOT / "Group_101_Assignment_1_Report_Final.docx"
+
+
+def replace_paragraph(paragraph, text):
+    paragraph.clear()
+    paragraph.add_run(text)
+
+
+def main():
+    if not TEMPLATE.exists():
+        raise FileNotFoundError(f"Report template not found: {TEMPLATE}")
+
+    copy2(TEMPLATE, OUTPUT)
+    doc = Document(OUTPUT)
+
+    # Fill the supplied Group 101 member details.
+    member_two = doc.tables[0].rows[2].cells
+    replace_paragraph(member_two[1].paragraphs[0], "MEENAKSHI VASHISTHA")
+    replace_paragraph(member_two[2].paragraphs[0], "2025AA05129")
+
+    member_four = doc.tables[0].rows[4].cells
+    replace_paragraph(member_four[1].paragraphs[0], "Mrudhula Raya")
+    replace_paragraph(member_four[2].paragraphs[0], "2025AA05839")
+    replace_paragraph(
+        member_four[3].paragraphs[0],
+        "Pipeline B Judge Metrics, Report & Packaging: Implemented the LLM-as-a-Judge "
+        "Faithfulness and Answer Relevance evaluation for RAG; finalized the evaluation "
+        "notebook/script and metrics outputs; compiled the report evidence, README, and "
+        "submission package guidance.",
+    )
+
+    paragraphs = doc.paragraphs
+    replace_paragraph(
+        paragraphs[27],
+        "Pipeline B was executed in the BITS PRAYOGSHALA virtual lab using Ollama at "
+        "http://localhost:11434, llama3.1:8b for generation and judging, and nomic-embed-text "
+        "for retrieval embeddings. The retained Part C screenshots show the lab session and "
+        "execution; remote-session URL tokens are redacted in the submission copy. "
+        "Hardware/GPU specifications were not recorded in the supplied logs.",
+    )
+    replace_paragraph(
+        paragraphs[29],
+        "Metrics Summary (100 queries; token-F1 relevance threshold 0.5): Recall@K for K=1..10 "
+        "was 0.17, 0.23, 0.26, 0.28, 0.33, 0.35, 0.38, 0.41, 0.45, and 0.46. "
+        "MRR was 0.2418 and MAP was 0.2441. The Recall@K plot is included as "
+        "outputs/recall_at_k_curve.png.",
+    )
+    replace_paragraph(
+        paragraphs[30],
+        "Critical Analysis 1 - Diminishing Returns: Recall continued to improve through K=10, "
+        "but gains were generally small after K=5. The final increment from K=9 to K=10 was "
+        "only 0.01, so a larger candidate pool has limited practical value beyond this point "
+        "for this evaluation set.",
+    )
+    replace_paragraph(
+        paragraphs[31],
+        "Critical Analysis 2 - Confidence Calibration: Nine examples placed a gold answer at "
+        "rank 2 or 3. The average top-1 confidence was 0.6798 when incorrect versus 0.6009 "
+        "when correct, showing that high top-rank confidence was not reliably calibrated. "
+        "The rank-aware metrics therefore reveal useful candidates that top-1 confidence alone misses.",
+    )
+    replace_paragraph(
+        paragraphs[33],
+        "Each QuAC example is handled against its own passage: overlapping chunks are embedded "
+        "with nomic-embed-text and the top three cosine-similarity matches are passed to "
+        "llama3.1:8b. A second verifier requires a direct answer supported by cited retrieved "
+        "evidence; unsupported or uncited candidates become Unanswerable. In the 100-example "
+        "rerun, 99 records completed and one failed during generation: Ollama timed out after "
+        "180 seconds for C_207b6af621e445289ae79262dfc3f3cb_0_t1. This was an upstream RAG "
+        "execution failure, not a failed judge call. Answerability accuracy on the 99 completed "
+        "records was 81.82% (TN=68, FP=11, FN=7, TP=13; Unanswerable is the positive class).",
+    )
+    replace_paragraph(
+        paragraphs[34],
+        "M4 used llama3.1:8b at temperature 0. for two separate 1-5 JSON judgments. Faithfulness "
+        "receives the question, answer, and retrieved chunks; Answer Relevance receives only the "
+        "question and answer. The final set has 99 evaluated records and one skipped upstream "
+        "generation failure. Mean Faithfulness was 4.9899/5 (0.9975 normalized); mean Answer "
+        "Relevance was 3.5758/5 (0.6439 normalized). An earlier legacy notebook export recorded "
+        "an Ollama HTTP 500 during judging for C_4815dacd72a145519e1abb7e2c90ca7d_0_t10; the "
+        "final M4 output later judged that record successfully. The logged 500 does not expose a "
+        "deeper server-side cause. These are automated judge scores, not proof of correctness: "
+        "qualitative review found a false abstention that received full Faithfulness credit.",
+    )
+    paragraphs[35].insert_paragraph_before(
+        "Faithfulness methodology and prompt: src/rag_evaluation.py uses retrieved_context when "
+        "present (and falls back to the original passage only when retrieved chunks are absent). "
+        "All 99 evaluated records had retrieved chunks, so the full original passage was not used "
+        "for any final Faithfulness judgment. The system prompt says to judge only whether claims "
+        "are supported by supplied evidence, use no outside knowledge, penalize invented or "
+        "unsupported inferences, and give Unanswerable a high score only when the evidence lacks "
+        "a direct answer. It requests JSON with an integer score from 1 to 5 and a brief reason."
+    )
+    paragraphs[35].insert_paragraph_before(
+        "Answer Relevance methodology and prompt: the judge sees only the question and generated "
+        "answer, not the evidence. It penalizes off-topic, evasive, redundant, and circular "
+        "answers; it accepts concise direct facts and says a clear Unanswerable abstention should "
+        "receive 4/5. Thus relevance assesses responsiveness, while evidence-based abstention "
+        "quality belongs to Faithfulness."
+    )
+    paragraphs[35].insert_paragraph_before(
+        'Qualitative audit: a high-scoring example asks "When was The Naked Truth released?"; '
+        '"September 27, 2005" received 5/5 for both measures and is directly stated in retrieved '
+        'evidence. A low-Relevance example asks "Are there any other interesting aspects about '
+        'this article?"; the answer gives supported details about Diane Schuur and Stan Getz but '
+        "received 1/5 for relevance. This points to difficulty with broad/context-dependent "
+        "follow-ups (and possibly judge inconsistency). A borderline Faithfulness example says "
+        "Dian Belmont is Sandy's aunt; the evidence calls Sandy Dian's nephew, while the judge "
+        "deducted one point because the relation was not stated in that exact form."
+    )
+    paragraphs[35].insert_paragraph_before(
+        "Unanswerable audit: 24 of 99 generated answers were Unanswerable; all 24 received "
+        "Faithfulness 5/5 and Relevance 4/5, consistent with the prompt's clear-abstention rule "
+        "but not proof that each abstention was warranted. There were 20 gold-unanswerable "
+        "examples: 13 correct abstentions and 7 missed abstentions; 11 answerable examples were "
+        'also incorrectly abstained upon. In one clear failure, "What was the first film he did '
+        'in the US?" has "Flesh and Blood (1985)" explicitly in retrieved evidence, but the system '
+        "answered Unanswerable. The judge nevertheless gave Faithfulness 5/5 and Relevance 4/5. "
+        "This false abstention shows that the near-perfect Faithfulness mean is over-optimistic "
+        "and must be read alongside these failures."
+    )
+    replace_paragraph(
+        paragraphs[36],
+        "Representative environment, prompt, answerable, unanswerable, execution, and evaluation "
+        "screenshots are supplied in outputs/PartC_Screenshots.docx. That file is included with the "
+        "submission package alongside the Pipeline A and Pipeline B output logs and JSON files.",
+    )
+    replace_paragraph(
+        paragraphs[38],
+        "[x] Part A Deliverable: notebook/script, Top-K candidates and confidence scores, no-answer "
+        "flags, from-scratch Recall@K/MRR/MAP, Recall@K plot, and critical analysis are included.",
+    )
+    replace_paragraph(
+        paragraphs[39],
+        "[x] Part B Deliverable: end-to-end RAG notebook/script, local Ollama integration, execution "
+        "log, Unanswerable handling, and LLM-as-a-Judge Faithfulness and Answer Relevance outputs are included.",
+    )
+    replace_paragraph(
+        paragraphs[40],
+        "[x] Part C Screenshots: the separate PartC_Screenshots.docx file contains test-case and "
+        "BITS PRAYOGSHALA environment and execution evidence. Its earlier judge-summary screenshot "
+        "is superseded by the final M4 JSON metrics reported above.",
+    )
+    replace_paragraph(
+        paragraphs[41],
+        "[x] Contribution & Report: All four member names, BITS IDs, and contributions are listed in the report.",
+    )
+    replace_paragraph(
+        paragraphs[42],
+        "[x] Archive & Single Submission: all deliverables are packaged in 101.zip; one group member "
+        "must still upload the archive through the portal.",
+    )
+
+    doc.save(OUTPUT)
+    print(OUTPUT)
+
+
+if __name__ == "__main__":
+    main()

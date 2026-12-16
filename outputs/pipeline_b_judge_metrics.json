@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "created_utc": "2026-12-15T14:18:27.720236+00:00",
+    "judge_model": "llama3.1:8b",
+    "ollama_url": "http://localhost:11434",
+    "input": "outputs/pipeline_b_predictions.json",
+    "rubric": "Faithfulness is judged against retrieved evidence; relevance is judged from question and answer only."
+  },
+  "evaluated_examples": 3,
+  "skipped_examples": 0,
+  "faithfulness_mean_1_to_5": 5,
+  "faithfulness_mean_0_to_1": 1.0,
+  "answer_relevance_mean_1_to_5": 3.6667,
+  "answer_relevance_mean_0_to_1": 0.6667
+}
