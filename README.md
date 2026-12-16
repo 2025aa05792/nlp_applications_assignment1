@@ -42,19 +42,21 @@ python part_b_rag_qa.py --limit 3 --output outputs/pipeline_b_predictions.json -
 python evaluate_pipeline_b.py --input outputs/pipeline_b_predictions.json --limit 3
 ```
 
-For the final run, omit `--limit` from both commands:
+For the agreed final set, save predictions and M4 results under the final-run filenames:
 
 ```bash
-python part_b_rag_qa.py --output outputs/pipeline_b_predictions.json --log outputs/pipeline_b_execution_log.txt
-python evaluate_pipeline_b.py --input outputs/pipeline_b_predictions.json --judge-model llama3.1:8b
+python part_b_rag_qa.py --output outputs/pipeline_b_100_rerun.json --log outputs/pipeline_b_100_rerun.log
+python evaluate_pipeline_b.py --input outputs/pipeline_b_100_rerun.json --details-output outputs/pipeline_b_final_judge_results.json --summary-output outputs/pipeline_b_final_judge_metrics.json --judge-model llama3.1:8b
 ```
 
-The evaluator writes:
+The final evaluator writes:
 
-- `outputs/pipeline_b_judge_metrics.json`: final mean Faithfulness and Answer Relevance scores on 1-5 and normalized 0-1 scales.
-- `outputs/pipeline_b_judge_results.json`: per-example scores, reasons, raw judge responses, and skipped records for auditability.
+- `outputs/pipeline_b_final_judge_metrics.json`: final mean Faithfulness and Answer Relevance scores on 1-5 and normalized 0-1 scales.
+- `outputs/pipeline_b_final_judge_results.json`: per-example scores, reasons, raw judge responses, and skipped records for auditability.
 
 Faithfulness is judged strictly against the retrieved chunks passed to answer generation. Answer Relevance sees only the question and generated answer, so it cannot award relevance merely because an answer matches related context. Both prompts use temperature 0 and require 1-5 JSON scores.
+
+The generic `outputs/pipeline_b_judge_metrics.json` and `outputs/pipeline_b_judge_results.json` are three-record smoke-test artifacts, not final results. The older `outputs/pipeline_b_predictions.json` and `outputs/pipeline_b_execution_log.txt` are a partial run that stopped at record 83. These legacy files are left in the workspace but excluded from `101.zip`; use the 100-record rerun and `pipeline_b_final_judge_*` files for the submitted scores.
 
 ## Reviewed final M4 run
 

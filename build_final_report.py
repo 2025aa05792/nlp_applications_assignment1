@@ -23,14 +23,26 @@ def main():
     copy2(TEMPLATE, OUTPUT)
     doc = Document(OUTPUT)
 
+    roadmap_statuses = [
+        "Completed",
+        "Completed",
+        "Completed",
+        "Completed",
+        "Completed",
+        "Completed",
+        "Completed, pending portal upload",
+    ]
+    for row_index, status in enumerate(roadmap_statuses, start=1):
+        doc.tables[2].cell(row_index, 4).text = status
+
     # Fill the supplied Group 101 member details.
     member_two = doc.tables[0].rows[2].cells
     replace_paragraph(member_two[1].paragraphs[0], "MEENAKSHI VASHISTHA")
-    replace_paragraph(member_two[2].paragraphs[0], "2025AA05129")
+    replace_paragraph(member_two[2].paragraphs[0], "2025aa05129@wilp.bits-pilani.ac.in")
 
     member_four = doc.tables[0].rows[4].cells
     replace_paragraph(member_four[1].paragraphs[0], "Mrudhula Raya")
-    replace_paragraph(member_four[2].paragraphs[0], "2025AA05839")
+    replace_paragraph(member_four[2].paragraphs[0], "2025aa05839@wilp.bits-pilani.ac.in")
     replace_paragraph(
         member_four[3].paragraphs[0],
         "Pipeline B Judge Metrics, Report & Packaging: Implemented the LLM-as-a-Judge "
@@ -107,6 +119,17 @@ def main():
         "answers; it accepts concise direct facts and says a clear Unanswerable abstention should "
         "receive 4/5. Thus relevance assesses responsiveness, while evidence-based abstention "
         "quality belongs to Faithfulness."
+    )
+    paragraphs[35].insert_paragraph_before(
+        "The difference between Faithfulness (4.9899/5) and Answer Relevance (3.5758/5) highlights "
+        "that factual grounding does not necessarily guarantee responsiveness. The generated "
+        "answers were generally supported by the retrieved evidence, but some failed to adequately "
+        "address broad or context-dependent follow-up questions. This indicates that retrieval and "
+        "grounding quality alone are insufficient to ensure a satisfactory QA system. The system "
+        "must also interpret conversational intent and generate answers that directly satisfy the "
+        "information need. Furthermore, the near-perfect Faithfulness score should be interpreted "
+        "cautiously because the judge incorrectly awarded full credit to at least one false "
+        "abstention despite supporting evidence being available."
     )
     paragraphs[35].insert_paragraph_before(
         'Qualitative audit: a high-scoring example asks "When was The Naked Truth released?"; '
